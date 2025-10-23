@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Esercizio BTS 1.1 - Introduzione a Bootstrap 5</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container my-5">
+        <h1 class="text-primary mb-4">Esercizio BTS 1.1 - Domande su Bootstrap 5</h1>
+
+        <!-- Domanda 1 -->
+        <div class="card mb-4">
+            <div class="card-header bg-primary text-white">
+                <h3>1. A cosa serve Bootstrap?</h3>
+            </div>
+            <div class="card-body">
+                <p class="lead">
+                    <strong>Bootstrap</strong> è un framework front-end gratuito che permette uno sviluppo web più veloce e semplice. 
+                    Include template di design basati su HTML e CSS per tipografia, form, pulsanti, tabelle, navigazione, 
+                    modali, caroselli di immagini e molti altri componenti, oltre a plugin JavaScript opzionali. 
+                    Bootstrap offre anche la capacità di creare facilmente design responsive, ovvero siti web che si 
+                    adattano automaticamente a tutti i dispositivi, dagli smartphone ai desktop di grandi dimensioni.
+                </p>
+                <h5>Vantaggi principali:</h5>
+                <ul>
+                    <li><strong>Facile da usare:</strong> Chiunque con conoscenze base di HTML e CSS può iniziare a usare Bootstrap</li>
+                    <li><strong>Responsive:</strong> Il CSS responsive di Bootstrap si adatta a telefoni, tablet e desktop</li>
+                    <li><strong>Mobile-first:</strong> Gli stili mobile-first fanno parte del framework core</li>
+                    <li><strong>Compatibilità browser:</strong> Bootstrap 5 è compatibile con tutti i browser moderni</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Domanda 2 -->
+        <div class="card mb-4">
+            <div class="card-header bg-success text-white">
+                <h3>2. Cosa devi importare per creare una pagina web con Bootstrap?</h3>
+            </div>
+            <div class="card-body">
+                <p class="lead">Per utilizzare Bootstrap 5, devi importare il file CSS nel &lt;head&gt; e il file JavaScript prima della chiusura del &lt;/body&gt;:</p>
+
+                <h5 class="mt-3">CSS da inserire nel &lt;head&gt;:</h5>
+                <div class="bg-light p-3 border rounded">
+                    <code>
+                        &lt;link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"&gt;
+                    </code>
+                </div>
+
+                <h5 class="mt-3">JavaScript da inserire prima di &lt;/body&gt;:</h5>
+                <div class="bg-light p-3 border rounded">
+                    <code>
+                        &lt;script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"&gt;&lt;/script&gt;
+                    </code>
+                </div>
+
+                <h5 class="mt-3">Struttura HTML completa:</h5>
+                <div class="bg-light p-3 border rounded">
+                    <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="it"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;
+    &lt;title&gt;Pagina Bootstrap 5&lt;/title&gt;
+    &lt;link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;div class="container"&gt;
+        &lt;h1&gt;La mia prima pagina Bootstrap&lt;/h1&gt;
+    &lt;/div&gt;
+    &lt;script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                </div>
+            </div>
+        </div>
+
+        <!-- Domanda 3 -->
+        <div class="card mb-4">
+            <div class="card-header bg-info text-white">
+                <h3>3. Cos'è un CDN? Che vantaggi comporta?</h3>
+            </div>
+            <div class="card-body">
+                <h5>Definizione:</h5>
+                <p class="lead">
+                    <strong>CDN</strong> significa <strong>Content Delivery Network</strong> (Rete di Distribuzione dei Contenuti). 
+                    È una rete di server distribuiti geograficamente che forniscono contenuti agli utenti in base alla loro posizione fisica.
+                </p>
+
+                <h5>Vantaggi del CDN rispetto a scaricare Bootstrap localmente:</h5>
+                <ul>
+                    <li><strong>Velocità di caricamento:</strong> Il file viene servito dal server più vicino all'utente</li>
+                    <li><strong>Caching:</strong> Molti utenti hanno già scaricato Bootstrap da jsDelivr visitando altri siti, quindi viene caricato dalla cache del browser</li>
+                    <li><strong>Riduzione del carico sul server:</strong> I file non vengono serviti dal tuo server web</li>
+                    <li><strong>Disponibilità e affidabilità:</strong> I CDN hanno alta disponibilità e ridondanza</li>
+                    <li><strong>Aggiornamenti automatici:</strong> Non serve aggiornare manualmente i file</li>
+                    <li><strong>Risparmio di banda:</strong> Non consumi la banda del tuo hosting</li>
+                </ul>
+
+                <h5>Svantaggi del CDN:</h5>
+                <ul>
+                    <li><strong>Dipendenza da servizi esterni:</strong> Se il CDN è offline, Bootstrap non si carica</li>
+                    <li><strong>Privacy:</strong> Il CDN può tracciare le richieste degli utenti</li>
+                    <li><strong>Controllo limitato:</strong> Non puoi modificare i file di Bootstrap</li>
+                </ul>
+
+                <h5>Confronto: CDN vs Hosting Locale</h5>
+                <table class="table table-bordered mt-3">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>Caratteristica</th>
+                            <th>CDN</th>
+                            <th>Hosting Locale</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Velocità</td>
+                            <td>Più veloce (cache + server vicini)</td>
+                            <td>Dipende dal tuo server</td>
+                        </tr>
+                        <tr>
+                            <td>Affidabilità</td>
+                            <td>Dipende dal CDN</td>
+                            <td>Dipende dal tuo server</td>
+                        </tr>
+                        <tr>
+                            <td>Controllo</td>
+                            <td>Limitato</td>
+                            <td>Completo</td>
+                        </tr>
+                        <tr>
+                            <td>Privacy</td>
+                            <td>Minore</td>
+                            <td>Maggiore</td>
+                        </tr>
+                        <tr>
+                            <td>Banda</td>
+                            <td>Non consuma la tua banda</td>
+                            <td>Consuma la tua banda</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Domanda 4 -->
+        <div class="card mb-4">
+            <div class="card-header bg-warning text-dark">
+                <h3>4. A cosa serve l'attributo content="width=device-width, initial-scale=1"?</h3>
+            </div>
+            <div class="card-body">
+                <p class="lead">
+                    Questo attributo fa parte del tag <code>&lt;meta name="viewport"&gt;</code> e serve per garantire 
+                    un corretto rendering responsive su tutti i dispositivi.
+                </p>
+
+                <h5>Spiegazione dettagliata:</h5>
+                <div class="alert alert-primary">
+                    <strong>Tag completo:</strong><br>
+                    <code>&lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;</code>
+                </div>
+
+                <h5>Componenti dell'attributo:</h5>
+                <ul>
+                    <li>
+                        <strong>width=device-width:</strong> Imposta la larghezza della pagina uguale alla larghezza dello schermo del dispositivo. 
+                        Questo valore varia a seconda del dispositivo (smartphone, tablet, desktop). Senza questa impostazione, 
+                        i dispositivi mobile mostrerebbero la pagina come su desktop, richiedendo zoom e scroll orizzontale.
+                    </li>
+                    <li>
+                        <strong>initial-scale=1:</strong> Imposta il livello di zoom iniziale al 100% quando la pagina viene caricata 
+                        per la prima volta dal browser. Questo garantisce che la pagina non sia né ingrandita né rimpicciolita all'apertura.
+                    </li>
+                </ul>
+
+                <h5>Importanza per il Responsive Design:</h5>
+                <p>
+                    Bootstrap 5 è progettato con un approccio <strong>mobile-first</strong>. Questo tag viewport è <strong>essenziale</strong> 
+                    per garantire che gli stili responsive di Bootstrap funzionino correttamente. Senza questo tag, 
+                    i breakpoint e le media query di Bootstrap non si attiverebbero correttamente, compromettendo 
+                    l'esperienza utente su dispositivi mobili.
+                </p>
+
+                <div class="alert alert-danger mt-3">
+                    <strong>Nota:</strong> Questo tag deve essere sempre inserito nel &lt;head&gt; della pagina HTML 
+                    quando si utilizza Bootstrap 5!
+                </div>
+            </div>
+        </div>
+
+        <!-- Domanda 5 -->
+        <div class="card mb-4">
+            <div class="card-header bg-danger text-white">
+                <h3>5. Che differenza c'è tra Container e Container Fluid?</h3>
+            </div>
+            <div class="card-body">
+                <h5>Container (.container)</h5>
+                <p>
+                    La classe <code>.container</code> crea un contenitore responsive a <strong>larghezza fissa</strong> 
+                    che cambia in base ai breakpoint. Ha margini laterali e si centra automaticamente nella pagina.
+                </p>
+
+                <h6>Larghezze del .container ai vari breakpoint:</h6>
+                <table class="table table-striped">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>Breakpoint</th>
+                            <th>Dimensione schermo</th>
+                            <th>Max-width container</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Extra small (xs)</td>
+                            <td>&lt; 576px</td>
+                            <td>100%</td>
+                        </tr>
+                        <tr>
+                            <td>Small (sm)</td>
+                            <td>≥ 576px</td>
+                            <td>540px</td>
+                        </tr>
+                        <tr>
+                            <td>Medium (md)</td>
+                            <td>≥ 768px</td>
+                            <td>720px</td>
+                        </tr>
+                        <tr>
+                            <td>Large (lg)</td>
+                            <td>≥ 992px</td>
+                            <td>960px</td>
+                        </tr>
+                        <tr>
+                            <td>Extra large (xl)</td>
+                            <td>≥ 1200px</td>
+                            <td>1140px</td>
+                        </tr>
+                        <tr>
+                            <td>Extra extra large (xxl)</td>
+                            <td>≥ 1400px</td>
+                            <td>1320px</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h5 class="mt-4">Container Fluid (.container-fluid)</h5>
+                <p>
+                    La classe <code>.container-fluid</code> crea un contenitore a <strong>larghezza piena</strong> 
+                    che occupa sempre il 100% della larghezza del viewport, senza margini laterali.
+                </p>
+
+                <h5 class="mt-4">Quando usare uno o l'altro?</h5>
+                <ul>
+                    <li>
+                        <strong>Usa .container</strong> quando vuoi un layout centrato con margini laterali, 
+                        ideale per la maggior parte dei contenuti principali (articoli, form, sezioni informative).
+                    </li>
+                    <li>
+                        <strong>Usa .container-fluid</strong> quando vuoi che il contenuto si estenda per tutta la larghezza 
+                        dello schermo, ideale per header, footer, hero sections, gallerie di immagini full-width.
+                    </li>
+                </ul>
+
+                <div class="alert alert-success mt-3">
+                    <strong>Consiglio:</strong> Spesso si combinano entrambi! Ad esempio, un header con 
+                    <code>.container-fluid</code> per lo sfondo pieno e un <code>.container</code> interno 
+                    per centrare il contenuto.
+                </div>
+
+                <p class="mt-3">
+                    <strong>Nota:</strong> Per vedere la differenza visiva tra i due tipi di container, 
+                    apri il file <code>BTS_1.1.1.html</code> che mostra un esempio pratico.
+                </p>
+            </div>
+        </div>
+
+        <div class="alert alert-info">
+            <h5>Riferimenti Utili:</h5>
+            <ul class="mb-0">
+                <li>W3Schools Bootstrap 5: <a href="https://www.w3schools.com/bootstrap5/index.php" target="_blank">https://www.w3schools.com/bootstrap5/index.php</a></li>
+                <li>Documentazione Bootstrap 5: <a href="https://getbootstrap.com/docs/5.1/getting-started/introduction/" target="_blank">https://getbootstrap.com/docs/5.1/getting-started/introduction/</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
